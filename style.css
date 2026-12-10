@@ -38,3 +38,5 @@ body[data-page=up] .upgrade-columns{grid-template-columns:minmax(0,1fr) minmax(2
 
 /* 2.2 practice counter */
 .practice-info{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin:14px 0;padding:12px;background:#151515;border:1px solid #393430}.practice-info>div{flex:1;min-width:110px}.practice-info strong{display:block;font-size:19px;color:#e7b47d;font-variant-numeric:tabular-nums}.practice-info .secondary{margin-left:auto}.wheel-center #wheel-value{font-size:clamp(20px,3vw,34px);font-variant-numeric:tabular-nums}.wheel-arc{transition:none}@media(max-width:600px){.practice-info{gap:8px}.practice-info .secondary{width:100%;margin:0}.wheel-center #wheel-value{font-size:25px}}
+
+.demo-counter strong{color:#e87536}.demo-output{padding:16px;margin:0 16px 16px;background:#1b1b1b;border:1px solid #38332f}.demo-output h3{margin:0 0 10px}.demo-output .upgrade-preview{max-width:300px;margin:auto;min-height:130px}.demo-output .art{max-height:120px}.demo-output .art img{max-height:120px;object-fit:contain}@media(max-width:600px){header nav{flex-wrap:wrap}.wallet{flex-wrap:wrap;gap:8px}.demo-counter{min-width:85px}}
